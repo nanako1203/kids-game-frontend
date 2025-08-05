@@ -1,0 +1,51 @@
+# ===================================================================
+# 这是一个为Node.js/Vue.js前端项目推荐的 .gitignore 文件模板
+# 将此文件放在您前端项目的根目录下
+# ===================================================================
+
+# 依赖文件夹 (最重要！)
+# 这个文件夹包含了所有下载的第三方库，体积巨大，必须忽略。
+# 其他人下载项目后，通过 `npm install` 或 `yarn install` 即可重新生成。
+/node_modules/
+
+# 编译和打包的产物
+# 这些是运行 `npm run build` 后生成的最终部署文件。
+/dist/
+/.output/
+/.nuxt/
+/build/
+
+# 日志文件
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+logs/
+
+# 环境变量文件 (包含敏感信息)
+# 这些文件通常包含API密钥等敏感信息，绝不能上传。
+.env
+.env.local
+.env.*.local
+
+# IDE 配置文件
+# 忽略VS Code的本地用户设置。
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+!.vscode/launch.json
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 缓存文件
+.npm/
+.yarn/cache
+.pnpm-store/
+
+# 其他临时文件
+*.tmp
+*.swp
+
